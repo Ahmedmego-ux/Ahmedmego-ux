@@ -1,6 +1,8 @@
 # Hi 👋, I'm Ahmed Magdy Ashmawy
 
-🚀 Flutter Developer specializing in building high-quality mobile applications
+**Junior Flutter Developer** in 6th of October, Egypt — I build iOS and Android apps in Flutter, and I'm open to junior Flutter / mobile roles.
+
+🌐 Portfolio: https://ahmed-magdy-flutter.vercel.app · 💼 LinkedIn: https://www.linkedin.com/in/ahmed-magdy-flutter/
 
 ---
 
@@ -32,15 +34,15 @@
 
 ## 🚀 Projects
 
+* 🌐 [Portfolio — screens and case studies](https://ahmed-magdy-flutter.vercel.app)
+* 🌱 [Agri Guide](https://github.com/Ahmedmego-ux/Agri-Guide) — Flutter app with AI plant diagnosis, chat assistant and marketplace
 * 📚 [Bookly App](https://github.com/Ahmedmego-ux/Bookly-App)
 * 🍔 [Hungry App](https://github.com/Ahmedmego-ux/Hungry-App)
-* 🌱 [Agri Guide](https://github.com/Ahmedmego-ux/Agri-Guide)
 
 ---
 
 ## 📫 Contact
 
 * 📧 [ahmedmagdy0102926@gmail.com](mailto:ahmedmagdy0102926@gmail.com)
-
-
-
+* 💼 [LinkedIn](https://www.linkedin.com/in/ahmed-magdy-flutter/)
+* 🌐 [Portfolio](https://ahmed-magdy-flutter.vercel.app)
