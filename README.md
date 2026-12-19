@@ -19,7 +19,6 @@
 
 * **Mobile Development:** Flutter, Dart
 * **Backend & Services:** Firebase, Supabase, REST APIs
-* **Local Storage:** Hive, SQLite
 * **Tools:** Git, GitHub
 
 ---
@@ -38,6 +37,7 @@
 * 🌱 [Agri Guide](https://github.com/Ahmedmego-ux/Agri-Guide) — Flutter app with AI plant diagnosis, chat assistant and marketplace
 * 📚 [Bookly App](https://github.com/Ahmedmego-ux/Bookly-App)
 * 🍔 [Hungry App](https://github.com/Ahmedmego-ux/Hungry-App)
+* 🛒 [Fruit E-Commerce App](https://github.com/Ahmedmego-ux/Fruites-E-Commerce)
 
 ---
 
